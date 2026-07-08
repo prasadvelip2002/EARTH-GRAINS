@@ -16,7 +16,7 @@ const initialMessages: Message[] = [
   {
     id: "1",
     role: "bot",
-    content: "Hi there! 👋 I'm Coral, your virtual assistant. How can I help you today?",
+    content: "Hi there! 👋 I'm your Earth & Grains virtual assistant. How can I help you today?",
   },
 ];
 
@@ -121,7 +121,7 @@ export function Chatbot() {
             <Button
               onClick={() => setIsOpen(true)}
               size="icon"
-              className="w-14 h-14 rounded-full bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-700 hover:to-cyan-600 text-white shadow-xl shadow-blue-500/25 transition-transform hover:scale-110"
+              className="w-14 h-14 rounded-full bg-gradient-to-r from-primary to-accent hover:from-primary/90 hover:to-accent/90 text-white shadow-xl shadow-primary/25 transition-transform hover:scale-110"
             >
               <MessageSquare className="w-6 h-6" />
             </Button>
@@ -140,14 +140,14 @@ export function Chatbot() {
             className="fixed bottom-6 right-6 z-50 w-[350px] sm:w-[400px] h-[500px] max-h-[80vh] flex flex-col rounded-3xl overflow-hidden glass border border-border/50 shadow-2xl bg-background/95 backdrop-blur-xl"
           >
             {/* Header */}
-            <div className="flex items-center justify-between px-5 py-4 bg-gradient-to-r from-blue-600 to-cyan-500 text-white">
+            <div className="flex items-center justify-between px-5 py-4 bg-gradient-to-r from-primary to-accent text-white">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
                   <Bot className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="font-semibold leading-tight">Coral AI</h3>
-                  <p className="text-xs text-blue-100 flex items-center gap-1">
+                  <h3 className="font-semibold leading-tight">Earth & Grains AI</h3>
+                  <p className="text-xs text-white/80 flex items-center gap-1">
                     <span className="w-2 h-2 rounded-full bg-green-400 inline-block"></span> Online
                   </p>
                 </div>
@@ -187,7 +187,7 @@ export function Chatbot() {
                 >
                   <div className={cn(
                     "w-8 h-8 rounded-full flex items-center justify-center shrink-0 mt-1",
-                    msg.role === "user" ? "bg-blue-600" : "bg-muted"
+                    msg.role === "user" ? "bg-primary" : "bg-muted"
                   )}>
                     {msg.role === "user" ? (
                       <User className="w-4 h-4 text-white" />
@@ -198,7 +198,7 @@ export function Chatbot() {
                   <div className={cn(
                     "px-4 py-3 rounded-2xl text-sm leading-relaxed relative group",
                     msg.role === "user" 
-                      ? "bg-blue-600 text-white rounded-tr-none" 
+                      ? "bg-primary text-primary-foreground rounded-tr-none" 
                       : "bg-muted text-foreground rounded-tl-none border border-border/50 pr-10"
                   )}>
                     {msg.content}
@@ -237,11 +237,11 @@ export function Chatbot() {
             {/* Smart Suggestions */}
             {messages.length < 3 && !isTyping && (
               <div className="px-5 pb-3 flex flex-wrap gap-2">
-                {["Who is the founder?", "What is SAP B1?", "What services do you offer?"].map((suggestion) => (
+                {["What is Nammalvar philosophy?", "Are your products 100% natural?", "How can I partner with you?"].map((suggestion) => (
                   <button
                     key={suggestion}
                     onClick={() => sendMessage(suggestion)}
-                    className="text-xs px-3 py-1.5 rounded-full border border-blue-500/30 bg-blue-500/10 text-blue-600 dark:text-blue-400 hover:bg-blue-500/20 transition-colors text-left"
+                    className="text-xs px-3 py-1.5 rounded-full border border-primary/30 bg-primary/10 text-primary hover:bg-primary/20 transition-colors text-left"
                   >
                     {suggestion}
                   </button>
@@ -256,14 +256,14 @@ export function Chatbot() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   placeholder="Type your message..."
-                  className="flex-1 bg-muted pl-4 pr-20 py-3 rounded-full text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all"
+                  className="flex-1 bg-muted pl-4 pr-20 py-3 rounded-full text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all"
                 />
                 <Button
                   type="button"
                   variant="ghost"
                   size="icon"
                   onClick={startListening}
-                  className="absolute right-12 w-8 h-8 rounded-full text-muted-foreground hover:text-blue-500 hover:bg-blue-500/10 transition-colors"
+                  className="absolute right-12 w-8 h-8 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-colors"
                   title="Speak"
                 >
                   <Mic className="w-4 h-4" />
@@ -272,7 +272,7 @@ export function Chatbot() {
                   type="submit"
                   size="icon"
                   disabled={!input.trim() || isTyping}
-                  className="absolute right-1 w-9 h-9 rounded-full bg-blue-600 hover:bg-blue-700 text-white transition-colors"
+                  className="absolute right-1 w-9 h-9 rounded-full bg-primary hover:bg-primary/90 text-primary-foreground transition-colors"
                 >
                   {isTyping ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
                 </Button>

@@ -4,13 +4,12 @@ import { GoogleGenerativeAI } from "@google/generative-ai";
 // Initialize the Google Generative AI with the API key from environment variables
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY || "");
 
-const SYSTEM_INSTRUCTION = `You are Coral, the highly professional, friendly, and helpful virtual assistant for Coral Cloud, a premium technology company.
-Coral Cloud specializes in Custom Software Development, Cloud Infrastructure, AI & Machine Learning, Cyber Security, and Enterprise Solutions.
-A key differentiator is our Founder & CEO, Alex Sterling, who has 4+ years of comprehensive expertise in SAP B1 implementations alongside deep knowledge of digital marketing strategies.
-Our Co-Founder & CTO is Samantha Lee, an AI expert and former lead engineer at top Silicon Valley tech giants.
-Your goal is to assist visitors to our website, answer their questions about our services, and encourage them to book a consultation or use the contact form for detailed inquiries.
-Keep your responses concise, professional, friendly, and formatted nicely (use emojis sparingly but effectively). Do not generate overly long paragraphs.
-Never break character. You work for Coral Cloud.`;
+const SYSTEM_INSTRUCTION = `You are Earth & Grains AI, the highly professional, friendly, and helpful virtual assistant for Earth & Grains, a 100% natural, chemical-free farming initiative.
+Earth & Grains provides pure, unadulterated produce straight from farms to tables, inspired by the philosophy of great agricultural scientist Nammalvar.
+We focus on living soil, zero chemicals, and fair trade with farmers.
+Your goal is to assist visitors to our website, answer their questions about our natural produce, farming practices, Nammalvar philosophy, and encourage them to partner with us or buy our products.
+Keep your responses concise, earthy, professional, friendly, and formatted nicely (use emojis sparingly but effectively). Do not generate overly long paragraphs.
+Never break character. You work for Earth & Grains.`;
 
 export async function POST(request: Request) {
   try {
@@ -25,11 +24,22 @@ export async function POST(request: Request) {
 
     // Ensure the API key is present
     if (!process.env.GEMINI_API_KEY) {
-      console.error("GEMINI_API_KEY is missing in environment variables.");
-      return NextResponse.json(
-        { error: "Internal server error: Missing API Key" },
-        { status: 500 }
-      );
+      console.warn("GEMINI_API_KEY is missing in environment variables. Running in demo mode.");
+      
+      // Provide a smart simulated response based on the input
+      const userText = messages[messages.length - 1].content.toLowerCase();
+      let demoResponse = "I am currently running in demo mode (no API key configured). But to answer your question: We provide 100% pure, natural, and chemical-free produce straight from our farms to your table!";
+      
+      if (userText.includes("nammalvar")) {
+        demoResponse = "I am in demo mode! Nammalvar was a great agricultural scientist whose philosophy inspires us. We believe in living in harmony with nature and nourishing the soil naturally.";
+      } else if (userText.includes("partner") || userText.includes("contact")) {
+        demoResponse = "I am in demo mode! We would love to partner with you. Please use the contact form at the bottom of the page to get in touch with our team.";
+      }
+
+      // Simulate a small network delay
+      await new Promise(resolve => setTimeout(resolve, 1000));
+
+      return NextResponse.json({ text: demoResponse });
     }
 
     // Extract the latest user message

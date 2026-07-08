@@ -1,0 +1,210 @@
+{
+  "navbar": {
+    "home": "Home",
+    "ourPhilosophy": "Our Philosophy",
+    "produce": "Produce",
+    "farmers": "Farmers",
+    "contact": "Contact",
+    "ourProduceBtn": "Our Produce"
+  },
+  "hero": {
+    "inspiredBy": "Inspired by Nammalvar Philosophy",
+    "titleLine1": "Living Soil.",
+    "titleLine2": "100% Natural.",
+    "titleLine3": "Zero Chemicals.",
+    "description": "We provide pure, unadulterated produce straight from our farms to your table. No chemicals. Nothing mixed. Just 100% pure natural goodness.",
+    "quote": "\"Man vasithaal maram valarum; Mannai kaapom, uyirai kaapom.\"",
+    "discoverBtn": "Discover Our Produce",
+    "philosophyBtn": "Our Philosophy"
+  },
+  "trust": {
+    "pillars": [
+      { "label": "100% NATURAL", "sub": "ABSOLUTELY PURE" },
+      { "label": "ZERO CHEMICALS", "sub": "NO SYNTHETICS" },
+      { "label": "NO MIXING", "sub": "UNADULTERATED" },
+      { "label": "FARM DIRECT", "sub": "OUR PROMISE" },
+      { "label": "LIVING SOIL", "sub": "TRUE HEALTH" }
+    ]
+  },
+  "about": {
+    "subtitle": "Our Philosophy",
+    "titleInspired": "Inspired by",
+    "titleHighlight": "Nammalvar Philosophy",
+    "quote": "\"Live in harmony with Nature. Nourish the soil. Nourish life. For a just, healthy and compassionate world.\"",
+    "description": "Earth & Grains was founded on the principles laid down by the great agricultural scientist Nammalvar. We strictly ensure that everything we provide is 100% pure natural, with absolutely no chemicals and no mixing. By nurturing the soil naturally, we nurture ourselves and future generations.",
+    "features": [
+      "100% Pure Natural",
+      "Zero Synthetic Chemicals",
+      "No Mixing or Adulteration",
+      "Revitalized soil ecosystem",
+      "Fair trade with farmers",
+      "Wholesome, unadulterated nutrition"
+    ]
+  },
+  "process": {
+    "subtitle": "Farm to Table",
+    "titleStart": "From Living Soil",
+    "titleHighlight": "to Your Table",
+    "steps": [
+      "Sowing",
+      "Nurturing",
+      "Harvesting",
+      "Purifying",
+      "Delivering"
+    ],
+    "stepLabel": "Step"
+  },
+  "gallery": {
+    "titleStart": "Glimpses of",
+    "titleHighlight": "Our Farm"
+  },
+  "testimonials": {
+    "subtitle": "Community Voices",
+    "titleStart": "Loved by",
+    "titleHighlight": "Partners & Consumers",
+    "reviews": [
+      {
+        "name": "Rajesh Kumar",
+        "role": "Retail Partner, Green Grocers",
+        "feedback": "Partnering with Earth & Grains has been incredible for our store. Our customers constantly praise the quality and purity of the produce. We can genuinely feel the difference."
+      },
+      {
+        "name": "Lakshmi Natarajan",
+        "role": "Organic Farmer, Erode",
+        "feedback": "Following Nammalvar's methods with the support of Earth & Grains revitalized my land. The soil is alive again, and our yields are healthier than they have been in decades."
+      },
+      {
+        "name": "Dr. Anjali Desai",
+        "role": "Nutritionist",
+        "feedback": "I always recommend Earth & Grains to my clients. It is incredibly rare to find a brand so deeply committed to chemical-free, wholesome nutrition straight from the source."
+      }
+    ]
+  },
+  "cta": {
+    "titleStart": "Ready to Embrace",
+    "titleHighlight": "Pure Living?",
+    "description": "Join the movement towards natural farming and chemical-free food. Partner with us or shop our organic produce today.",
+    "partnerBtn": "Partner With Us",
+    "shopBtn": "Shop Produce"
+  },
+  "contact": {
+    "subtitle": "Contact Us",
+    "titleStart": "Let's Grow",
+    "titleHighlight": "Together",
+    "description": "Interested in our produce or looking to partner as a farmer? Reach out to us and let's discuss how we can collaborate.",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "locationValue": "Vanagam Farm, Tamil Nadu, India",
+    "hoursLabel": "Visiting Hours",
+    "hoursValue": "Mon - Sat: 8am - 5pm, Sunday: Closed",
+    "mapText": "Interactive Map Integration",
+    "formTitle": "Send us a Message",
+    "fullName": "Full Name *",
+    "fullNamePlace": "John Doe",
+    "emailAddr": "Email Address *",
+    "emailPlace": "john@example.com",
+    "phoneNumber": "Phone Number",
+    "phonePlace": "+91 98765 43210",
+    "farmName": "Business/Farm Name",
+    "farmPlace": "Your Farm or Store",
+    "enquiryType": "Enquiry Type *",
+    "enquirySelect": "Select an enquiry type...",
+    "enquiryWholesale": "Bulk/Wholesale Orders",
+    "enquiryFarmer": "Farmer Partnership",
+    "enquiryRetail": "Retail Enquiry",
+    "enquiryGeneral": "General Question",
+    "enquiryOther": "Other",
+    "messageDetails": "Message Details *",
+    "messagePlace": "Tell us how we can help you...",
+    "sendBtn": "Send Message",
+    "successMsg": "Thank you! Your message has been sent successfully. We'll be in touch soon.",
+    "errorMsg": "Something went wrong. Please try again later."
+  },
+  "footer": {
+    "description": "Nurturing soil, empowering farmers, and delivering pure, natural produce to your table.",
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": [
+      { "name": "About Us" },
+      { "name": "Our Philosophy" },
+      { "name": "Farm Process" },
+      { "name": "Contact" }
+    ],
+    "servicesTitle": "Our World",
+    "services": [
+      { "name": "Our Produce" },
+      { "name": "Farming Practices" },
+      { "name": "Nammalvar Philosophy" },
+      { "name": "Sustainability" }
+    ],
+    "newsletterTitle": "Stay Updated",
+    "newsletterDesc": "Subscribe to our newsletter for the latest farming insights and harvest news.",
+    "newsletterPlace": "Enter your email",
+    "subscribeBtn": "Subscribe",
+    "rights": "© 2026 Earth & Grains. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "certifications": {
+    "title": "Certified Organic",
+    "subtitle": "Trust in Every Grain"
+  },
+  "products": {
+    "subtitle": "Our Harvest",
+    "titleStart": "Featured",
+    "titleHighlight": "Produce",
+    "items": [
+      {
+        "name": "Mappillai Samba Rice",
+        "desc": "Traditional red rice, rich in iron and zinc. Perfect for a healthy lifestyle.",
+        "btn": "Enquire Now"
+      },
+      {
+        "name": "Karuppu Kavuni",
+        "desc": "Black rice packed with antioxidants. A nutritional powerhouse.",
+        "btn": "Enquire Now"
+      },
+      {
+        "name": "Cold-Pressed Groundnut Oil",
+        "desc": "100% pure, unrefined oil extracted using traditional wooden press.",
+        "btn": "Enquire Now"
+      },
+      {
+        "name": "Organic Finger Millet (Ragi)",
+        "desc": "Calcium-rich ancient grain, grown completely chemical-free.",
+        "btn": "Enquire Now"
+      }
+    ]
+  },
+  "statistics": {
+    "stats": [
+      { "value": "120+", "label": "Partner Farmers" },
+      { "value": "500+", "label": "Acres Regenerated" },
+      { "value": "100%", "label": "Chemical Free" },
+      { "value": "10k+", "label": "Happy Customers" }
+    ]
+  },
+  "faq": {
+    "subtitle": "Common Questions",
+    "titleStart": "Frequently Asked",
+    "titleHighlight": "Questions",
+    "questions": [
+      {
+        "q": "How do you ensure zero chemicals?",
+        "a": "We work directly with farmers who strictly follow Nammalvar's principles. Regular soil testing and unannounced field visits guarantee 100% natural practices."
+      },
+      {
+        "q": "Do you deliver across India?",
+        "a": "Yes! We ship our non-perishable grains, millets, and cold-pressed oils nationwide with trusted courier partners."
+      },
+      {
+        "q": "How can I partner as a farmer?",
+        "a": "We are always looking for passionate organic farmers. Please reach out via our contact form, and our procurement team will schedule a farm visit."
+      },
+      {
+        "q": "Are your products certified organic?",
+        "a": "Yes, our farms and products undergo rigorous certification processes to ensure they meet the highest organic standards in India."
+      }
+    ]
+  }
+}

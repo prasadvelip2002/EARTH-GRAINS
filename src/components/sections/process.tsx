@@ -1,20 +1,16 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Search, PenTool, LayoutTemplate, Code2, TestTube, Rocket, HeartHandshake } from "lucide-react";
+import { Droplets, Wheat, CheckCircle2, Truck, Sprout } from "lucide-react";
 import { clsx } from "clsx";
+import { useLanguage } from "@/context/LanguageContext";
 
-const processSteps = [
-  { title: "Discover", icon: Search },
-  { title: "Planning", icon: PenTool },
-  { title: "Design", icon: LayoutTemplate },
-  { title: "Development", icon: Code2 },
-  { title: "Testing", icon: TestTube },
-  { title: "Deployment", icon: Rocket },
-  { title: "Support", icon: HeartHandshake },
-];
+const icons = [Sprout, Droplets, Wheat, CheckCircle2, Truck];
 
 export function ProcessSection() {
+  const { t } = useLanguage();
+  const processStepsTitles = t("process", "steps") as string[];
+  
   return (
     <section className="py-24 relative overflow-hidden">
       <div className="container mx-auto px-4 md:px-6">
@@ -26,9 +22,9 @@ export function ProcessSection() {
             viewport={{ once: true }}
             className="inline-flex items-center gap-2"
           >
-            <span className="h-px w-8 bg-blue-500"></span>
-            <span className="text-sm font-semibold text-blue-500 tracking-wider uppercase">Our Process</span>
-            <span className="h-px w-8 bg-blue-500"></span>
+            <span className="h-px w-8 bg-primary"></span>
+            <span className="text-sm font-semibold text-primary tracking-wider uppercase">{t("process", "subtitle")}</span>
+            <span className="h-px w-8 bg-primary"></span>
           </motion.div>
           
           <motion.h2 
@@ -38,18 +34,18 @@ export function ProcessSection() {
             transition={{ delay: 0.1 }}
             className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight"
           >
-            How We <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-500">Deliver Excellence</span>
+            {t("process", "titleStart")} <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">{t("process", "titleHighlight")}</span>
           </motion.h2>
         </div>
 
-        <div className="relative max-w-5xl mx-auto">
+        <div className="relative max-w-4xl mx-auto">
           {/* Horizontal Line */}
-          <div className="absolute top-12 left-0 right-0 h-1 bg-gradient-to-r from-blue-500/20 via-cyan-500/50 to-blue-500/20 hidden md:block rounded-full"></div>
+          <div className="absolute top-12 left-0 right-0 h-1 bg-gradient-to-r from-primary/20 via-accent/50 to-primary/20 hidden md:block rounded-full"></div>
 
-          <div className="grid grid-cols-1 md:grid-cols-7 gap-8 md:gap-4 relative z-10">
-            {processSteps.map((step, index) => (
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-8 md:gap-4 relative z-10">
+            {processStepsTitles.map((title, index) => (
               <motion.div
-                key={step.title}
+                key={title}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-50px" }}
@@ -59,21 +55,24 @@ export function ProcessSection() {
                 {/* Icon Container */}
                 <div className={clsx(
                   "w-24 h-24 md:w-16 md:h-16 lg:w-20 lg:h-20 rounded-full flex items-center justify-center border-4 border-background bg-muted/50 transition-all duration-300 relative",
-                  "group-hover:bg-gradient-to-r group-hover:from-blue-600 group-hover:to-cyan-500 group-hover:border-blue-500/30 group-hover:shadow-lg group-hover:shadow-blue-500/25 group-hover:scale-110"
+                  "group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-accent group-hover:border-primary/30 group-hover:shadow-lg group-hover:shadow-primary/25 group-hover:scale-110"
                 )}>
-                  <step.icon className="w-8 h-8 md:w-6 md:h-6 lg:w-8 lg:h-8 text-muted-foreground group-hover:text-white transition-colors" />
+                  {(() => {
+                    const Icon = icons[index % icons.length];
+                    return <Icon className="w-8 h-8 md:w-6 md:h-6 lg:w-8 lg:h-8 text-muted-foreground group-hover:text-white transition-colors" />;
+                  })()}
                   
                   {/* Connection dot on the line */}
-                  <div className="absolute -z-10 w-full h-full bg-blue-500/20 rounded-full scale-150 opacity-0 group-hover:opacity-100 transition-opacity blur-md"></div>
+                  <div className="absolute -z-10 w-full h-full bg-primary/20 rounded-full scale-150 opacity-0 group-hover:opacity-100 transition-opacity blur-md"></div>
                 </div>
 
                 {/* Text content */}
                 <div>
-                  <h3 className="font-bold text-lg md:text-sm lg:text-base group-hover:text-cyan-500 transition-colors">
-                    {step.title}
+                  <h3 className="font-bold text-lg md:text-sm lg:text-base group-hover:text-accent transition-colors">
+                    {title}
                   </h3>
                   <span className="text-sm text-muted-foreground md:hidden lg:block">
-                    Step 0{index + 1}
+                    {t("process", "stepLabel")} 0{index + 1}
                   </span>
                 </div>
               </motion.div>
